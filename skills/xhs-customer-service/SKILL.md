@@ -2,7 +2,7 @@
 name: xhs-customer-service
 description: 当接待实证分析（Stata、SPSS、R、Python、AMOS、EViews 等）论文代做、辅导或课程作业客户时使用：包括客户发来截图、聊天记录、数据、do 文件或论文时判断需求、询问必要信息或报价；处理接单边界、样例展示、试跑与付款顺序、议价压价、调显著、单项或辅导、售后与交期等问题，以及商家询问「这个客户怎么回」。不用于小红书笔记、评论引导、硬广文案、AIGC 视频客户，或给已有 Stata 项目补 do。
 ---
-<!-- version: v115.5-slim-fast | baseline: v115.4 -->
+<!-- version: v115.6-slim-fast | baseline: v115.5 -->
 <!-- 维护约定：日常高频价表、报价契约与核心边界已内嵌本文件，90%日常轮次无需再读附录；低频复杂场景才按文末表读 references/。 -->
 # 实证分析客户接待与成交
 
